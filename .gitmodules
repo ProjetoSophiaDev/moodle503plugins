@@ -178,3 +178,67 @@
 	path = moodle/public/question/bank/importasversion
 	url = https://github.com/maths/moodle-qbank_importasversion.git
 	branch = MOODLE_503_STABLE
+[submodule "moodle/public/admin/tool/certificate"]
+	path = moodle/public/admin/tool/certificate
+	url = https://github.com/moodleworkplace/moodle-tool_certificate.git
+	branch = MOODLE_500_STABLE
+[submodule "moodle/public/admin/tool/coursearchiver"]
+	path = moodle/public/admin/tool/coursearchiver
+	url = https://github.com/Syxton/moodle-tool_coursearchiver.git
+	branch = master
+[submodule "moodle/public/admin/tool/redis"]
+	path = moodle/public/admin/tool/redis
+	url = https://github.com/moodle-an-hochschulen/moodle-tool_redis.git
+	branch = MOODLE_503_STABLE
+[submodule "moodle/public/admin/tool/opcache"]
+	path = moodle/public/admin/tool/opcache
+	url = https://github.com/moodle-an-hochschulen/moodle-tool_opcache.git
+	branch = MOODLE_503_STABLE
+[submodule "moodle/public/course/format/softcourse"]
+	path = moodle/public/course/format/softcourse
+	url = https://github.com/DigiDago/moodle-format_softcourse.git
+	branch = MOODLE_503_STABLE
+[submodule "moodle/public/course/format/tiles"]
+	path = moodle/public/course/format/tiles
+	url = https://bitbucket.org/dw8/moodle-format_tiles.git
+	branch = moodle51
+[submodule "moodle/public/theme/boost_union"]
+	path = moodle/public/theme/boost_union
+	url = https://github.com/moodle-an-hochschulen/moodle-theme_boost_union.git
+	branch = MOODLE_503_STABLE
+[submodule "moodle/public/theme/academi"]
+	path = moodle/public/theme/academi
+	url = https://github.com/lmsace/academi.git
+	branch = MOODLE_503_STABLE
+[submodule "moodle/public/filter/ace_inline"]
+	path = moodle/public/filter/ace_inline
+	url = https://github.com/trampgeek/moodle-filter_ace_inline.git
+	branch = main
+[submodule "moodle/public/local/sandbox"]
+	path = moodle/public/local/sandbox
+	url = https://github.com/moodleuulm/moodle-local_sandbox.git
+	branch = MOODLE_503_STABLE
+[submodule "moodle/public/local/accessibility"]
+	path = moodle/public/local/accessibility
+	url = https://github.com/AdrianoRuseler/moodle-local_accessibility.git
+	branch = main
+[submodule "moodle/public/local/quizanalytics"]
+	path = moodle/public/local/quizanalytics
+	url = https://github.com/ernestwting/moodle-local_quizanalytics.git
+	branch = main
+[submodule "moodle/public/local/aws"]
+	path = moodle/public/local/aws
+	url = https://github.com/catalyst/moodle-local_aws.git
+	branch = master
+[submodule "moodle/public/admin/tool/objectfs"]
+	path = moodle/public/admin/tool/objectfs
+	url = https://github.com/catalyst/moodle-tool_objectfs.git
+	branch = MOODLE_404_STABLE
+[submodule "moodle/public/admin/tool/s3logs"]
+	path = moodle/public/admin/tool/s3logs
+	url = https://github.com/catalyst/moodle-tool_s3logs.git
+	branch = MOODLE_405_STABLE
+[submodule "moodle/public/user/profile/field/brasilufmunicipio"]
+	path = moodle/public/user/profile/field/brasilufmunicipio
+	url = https://gitlab.com/adapta/moodle-profilefield_brasilufmunicipio.git
+	branch = main
