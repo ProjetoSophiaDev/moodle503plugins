@@ -54,3 +54,127 @@
 	path = moodle/public/mod/bigbluebuttonbn/extension/bnx
 	url = https://github.com/blindsidenetworks-ps/moodle-bbbext_bnx
 	branch = main
+[submodule "moodle/public/lib/editor/tiny/plugins/cloze"]
+	path = moodle/public/lib/editor/tiny/plugins/cloze
+	url = https://github.com/srobotta/moodle-tiny_cloze.git
+	branch = main
+[submodule "moodle/public/lib/editor/tiny/plugins/fontcolor"]
+	path = moodle/public/lib/editor/tiny/plugins/fontcolor
+	url = https://github.com/bfh/moodle-tiny_fontcolor.git
+	branch = main
+[submodule "moodle/public/lib/editor/tiny/plugins/preview"]
+	path = moodle/public/lib/editor/tiny/plugins/preview
+	url = https://github.com/dthies/moodle-tiny_preview.git
+	branch = main
+[submodule "moodle/public/blocks/xp"]
+	path = moodle/public/blocks/xp
+	url = https://github.com/FMCorz/moodle-block_xp.git
+	branch = master
+[submodule "moodle/public/blocks/completion_progress"]
+	path = moodle/public/blocks/completion_progress
+	url = https://github.com/deraadt/moodle-block_completion_progress.git
+	branch = master
+[submodule "moodle/public/blocks/dedication"]
+	path = moodle/public/blocks/dedication
+	url = https://github.com/catalyst/moodle-block_dedication.git
+	branch = MOODLE_500_STABLE
+[submodule "moodle/public/blocks/sharing_cart"]
+	path = moodle/public/blocks/sharing_cart
+	url = https://github.com/praxisdigital/moodle-block_sharing_cart.git
+	branch = MOODLE_53_STABLE
+[submodule "moodle/public/report/coursesize"]
+	path = moodle/public/report/coursesize
+	url = https://github.com/catalyst/moodle-report_coursesize.git
+	branch = MOODLE_401_STABLE
+[submodule "moodle/public/report/benchmark"]
+	path = moodle/public/report/benchmark
+	url = https://github.com/mikasmart/moodle-report_benchmark.git
+	branch = master
+[submodule "moodle/public/report/allbackups"]
+	path = moodle/public/report/allbackups
+	url = https://github.com/catalyst/moodle-report_allbackups.git
+	branch = MOODLE_404_STABLE
+[submodule "moodle/public/report/customsql"]
+	path = moodle/public/report/customsql
+	url = https://github.com/moodleou/moodle-report_customsql.git
+	branch = main
+[submodule "moodle/public/blocks/rbreport"]
+	path = moodle/public/blocks/rbreport
+	url = https://github.com/moodleworkplace/moodle-block_rbreport.git
+	branch = MOODLE_500_STABLE
+[submodule "moodle/public/availability/condition/relativedate"]
+	path = moodle/public/availability/condition/relativedate
+	url = https://github.com/ewallah/moodle-availability_relativedate.git
+	branch = main
+[submodule "moodle/public/availability/condition/sectioncompleted"]
+	path = moodle/public/availability/condition/sectioncompleted
+	url = https://github.com/bdecentgmbh/moodle-availability_sectioncompleted.git
+	branch = main
+[submodule "moodle/public/availability/condition/ipaddress"]
+	path = moodle/public/availability/condition/ipaddress
+	url = https://github.com/MFreakNL/moodle-availability_ipaddress.git
+	branch = main
+[submodule "moodle/public/question/type/oumultiresponse"]
+	path = moodle/public/question/type/oumultiresponse
+	url = https://github.com/moodleou/moodle-qtype_oumultiresponse.git
+	branch = main
+[submodule "moodle/public/question/type/vplquestion"]
+	path = moodle/public/question/type/vplquestion
+	url = https://github.com/AdrianoRuseler/moodle-qtype_vplquestion.git
+	branch = master
+[submodule "moodle/public/question/type/combined"]
+	path = moodle/public/question/type/combined
+	url = https://github.com/moodleou/moodle-qtype_combined.git
+	branch = main
+[submodule "moodle/public/question/type/essayautograde"]
+	path = moodle/public/question/type/essayautograde
+	url = https://github.com/gbateson/moodle-qtype_essayautograde.git
+	branch = master
+[submodule "moodle/public/question/behaviour/adaptive_adapted_for_coderunner"]
+	path = moodle/public/question/behaviour/adaptive_adapted_for_coderunner
+	url = https://github.com/trampgeek/moodle-qbehaviour_adaptive_adapted_for_coderunner.git
+	branch = master
+[submodule "moodle/public/question/type/coderunner"]
+	path = moodle/public/question/type/coderunner
+	url = https://github.com/trampgeek/moodle-qtype_coderunner.git
+	branch = master
+[submodule "moodle/public/question/type/pmatch"]
+	path = moodle/public/question/type/pmatch
+	url = https://github.com/moodleou/moodle-qtype_pmatch.git
+	branch = main
+[submodule "moodle/public/question/type/varnumericset"]
+	path = moodle/public/question/type/varnumericset
+	url = https://github.com/moodleou/moodle-qtype_varnumericset.git
+	branch = main
+[submodule "moodle/public/question/type/varnumeric"]
+	path = moodle/public/question/type/varnumeric
+	url = https://github.com/moodleou/moodle-qtype_varnumeric.git
+	branch = main
+[submodule "moodle/public/question/type/varnumunit"]
+	path = moodle/public/question/type/varnumunit
+	url = https://github.com/moodleou/moodle-qtype_varnumunit.git
+	branch = main
+[submodule "moodle/public/lib/editor/ousupsub"]
+	path = moodle/public/lib/editor/ousupsub
+	url = https://github.com/moodleou/moodle-editor_ousupsub.git
+	branch = main
+[submodule "moodle/public/question/behaviour/dfexplicitvaildate"]
+	path = moodle/public/question/behaviour/dfexplicitvaildate
+	url = https://github.com/maths/moodle-qbehaviour_dfexplicitvaildate.git
+	branch = master
+[submodule "moodle/public/question/behaviour/dfcbmexplicitvaildate"]
+	path = moodle/public/question/behaviour/dfcbmexplicitvaildate
+	url = https://github.com/maths/moodle-qbehaviour_dfcbmexplicitvaildate.git
+	branch = master
+[submodule "moodle/public/question/behaviour/adaptivemultipart"]
+	path = moodle/public/question/behaviour/adaptivemultipart
+	url = https://github.com/maths/moodle-qbehaviour_adaptivemultipart.git
+	branch = master
+[submodule "moodle/public/question/type/stack"]
+	path = moodle/public/question/type/stack
+	url = https://github.com/maths/moodle-qtype_stack.git
+	branch = master
+[submodule "moodle/public/question/bank/importasversion"]
+	path = moodle/public/question/bank/importasversion
+	url = https://github.com/maths/moodle-qbank_importasversion.git
+	branch = MOODLE_503_STABLE
