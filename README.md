@@ -108,7 +108,7 @@ git submodule add -b MOODLE_500_STABLE https://github.com/moodleworkplace/moodle
 
 - https://github.com/mudrd8mz/moodle-mod_subcourse
 ```bash
-git submodule add -b MOODLE_501_STABLE https://github.com/mudrd8mz/moodle-mod_subcourse.git mod/subcourse
+git submodule add -b MOODLE_503_STABLE https://github.com/mudrd8mz/moodle-mod_subcourse.git mod/subcourse
 ```
 
 - https://github.com/elearningsoftware/moodle-mod_journal
@@ -118,7 +118,7 @@ git submodule add -b master https://github.com/elearningsoftware/moodle-mod_jour
 
 - https://github.com/blindsidenetworks-ps/moodle-bbbext_bnx
 ```bash
-git submodule add -b 1.2.x-release https://github.com/blindsidenetworks-ps/moodle-bbbext_bnx mod/bigbluebuttonbn/extension/bnx
+git submodule add -b main https://github.com/blindsidenetworks-ps/moodle-bbbext_bnx mod/bigbluebuttonbn/extension/bnx
 ```
 
 ### TINY
@@ -153,14 +153,9 @@ git submodule add -b master https://github.com/deraadt/moodle-block_completion_p
 git submodule add -b MOODLE_500_STABLE https://github.com/catalyst/moodle-block_dedication.git blocks/dedication
 ```
 
-- https://github.com/donhinkelman/moodle-block_sharing_cart
-```bash
-git submodule add -b MOODLE_52_STABLE https://github.com/donhinkelman/moodle-block_sharing_cart.git blocks/sharing_cart
-```
-
 - https://github.com/praxisdigital/moodle-block_sharing_cart
 ```bash
-git submodule add -b MOODLE_52_STABLE https://github.com/praxisdigital/moodle-block_sharing_cart.git blocks/sharing_cart
+git submodule add -b MOODLE_53_STABLE https://github.com/praxisdigital/moodle-block_sharing_cart.git blocks/sharing_cart
 ```
 
 ### REPORT
@@ -306,6 +301,11 @@ git submodule add -b moodle51 https://bitbucket.org/dw8/moodle-format_tiles.git 
 - https://github.com/moodle-an-hochschulen/moodle-theme_boost_union
 ```bash
 git submodule add -b MOODLE_503_STABLE https://github.com/moodle-an-hochschulen/moodle-theme_boost_union.git theme/boost_union
+```
+
+- https://github.com/lmsace/academi/
+```bash
+git submodule add -b MOODLE_503_STABLE https://github.com/lmsace/academi.git theme/academi
 ```
 
 - https://github.com/lmsace/academi/
