@@ -242,3 +242,7 @@
 	path = moodle/public/user/profile/field/brasilufmunicipio
 	url = https://gitlab.com/adapta/moodle-profilefield_brasilufmunicipio.git
 	branch = main
+[submodule "moodle/public/admin/tool/monitoring"]
+	path = moodle/public/admin/tool/monitoring
+	url = https://github.com/daniil-berg/moodle-tool_monitoring.git
+	branch = main
