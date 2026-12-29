@@ -238,3 +238,7 @@
 	path = moodle/public/user/profile/field/brasilufmunicipio
 	url = https://gitlab.com/adapta/moodle-profilefield_brasilufmunicipio.git
 	branch = main
+[submodule "moodle/public/theme/academi"]
+	path = moodle/public/theme/academi
+	url = https://github.com/AdrianoRuseler/lmsace-academi.git
+	branch = MOODLE_503_STABLE
