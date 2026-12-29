@@ -206,10 +206,6 @@
 	path = moodle/public/theme/boost_union
 	url = https://github.com/moodle-an-hochschulen/moodle-theme_boost_union.git
 	branch = MOODLE_503_STABLE
-[submodule "moodle/public/theme/academi"]
-	path = moodle/public/theme/academi
-	url = https://github.com/lmsace/academi.git
-	branch = MOODLE_503_STABLE
 [submodule "moodle/public/filter/ace_inline"]
 	path = moodle/public/filter/ace_inline
 	url = https://github.com/trampgeek/moodle-filter_ace_inline.git
